@@ -1,0 +1,16 @@
+customer_id,full_name,email,city,signup_date,plan,monthly_spend
+1001,Avery Morgan,avery.morgan@example.com,Seattle,2024-01-15,Basic,19.99
+1002,Jordan Lee,jordan.lee@example.com,Austin,2024-02-03,Pro,49.00
+1003,Casey Patel,casey.patel@example.com,Chicago,2024-02-19,Enterprise,199.00
+1004,Riley Chen,riley.chen@example.com,Denver,2024-03-08,Basic,19.99
+1005,Taylor Brooks,taylor.brooks@example.com,Boston,2024-03-27,Pro,49.00
+1006,Quinn Rivera,quinn.rivera@example.com,Portland,2024-04-11,Basic,19.99
+1007,Emerson Kim,emerson.kim@example.com,New York,2024-04-29,Enterprise,199.00
+1008,Rowan Davis,rowan.davis@example.com,San Diego,2024-05-16,Pro,49.00
+1009,Finley Clark,finley.clark@example.com,Atlanta,2024-06-02,Basic,19.99
+1010,Reese Nguyen,reese.nguyen@example.com,Minneapolis,2024-06-21,Pro,49.00
+1011,Alexis Turner,alexis.turner@example.com,Phoenix,2024-07-07,Basic,19.99
+1012,Jamie Wilson,jamie.wilson@example.com,Miami,2024-07-25,Enterprise,199.00
+1013,Charlie Evans,charlie.evans@example.com,San Francisco,2024-08-13,Pro,49.00
+1014,Dakota Singh,dakota.singh@example.com,Charlotte,2024-09-01,Basic,19.99
+1015,Micah Foster,micah.foster@example.com,Nashville,2024-09-18,Pro,49.00
